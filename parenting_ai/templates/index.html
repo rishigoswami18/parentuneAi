@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parentune AI Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand-wrap" href="/app" aria-label="parentune.com home">
+                <span class="brand-mark">p</span>
+                <span class="brand-text">parentune.com</span>
+            </a>
+            <nav class="top-nav" aria-label="Parentune navigation">
+                <a href="#">Talk</a>
+                <a href="#">Blogs & Vlogs</a>
+                <a href="#">Ask Doctors</a>
+                <a href="#">Learn</a>
+                <a href="#">Services</a>
+            </nav>
+            <div class="header-actions">
+                <button class="language-pill" type="button">English</button>
+                <button class="join-btn" type="button" data-open-auth="signup">Join Parentune</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="search-strip" aria-label="Search filters">
+            <button type="button">Age Groups</button>
+            <button type="button">My Interests</button>
+            <div class="search-box">Type what you are looking for ...</div>
+            <button class="search-icon" type="button" aria-label="Search">Search</button>
+        </section>
+
+        <section class="chat-shell" aria-label="Parentune chatbot">
+            <div class="chat-title-row">
+                <div>
+                    <p class="section-kicker">AI Parenting Assistant</p>
+                    <h1>Got a parenting question?</h1>
+                    <p class="subtext">Ask about sleep, food, tantrums, fever, milestones or daily routines.</p>
+                </div>
+                <span class="auth-status" id="authStatus">Not logged in</span>
+            </div>
+
+            <div class="quick-row" aria-label="Suggested questions">
+                <button type="button" class="quick-prompt" data-prompt="How much should a 3 month old sleep in a day?">Sleep routine</button>
+                <button type="button" class="quick-prompt" data-prompt="What foods can I start for a 6 month old baby?">Starting solids</button>
+                <button type="button" class="quick-prompt" data-prompt="How do I manage toddler tantrums calmly?">Tantrums</button>
+                <button type="button" class="quick-prompt" data-prompt="When should I worry about fever in a toddler?">Fever</button>
+            </div>
+
+            <div class="workspace-grid">
+                <section class="chat-panel">
+                    <div class="chat-header">
+                        <div>
+                            <strong>Parenting AI</strong>
+                            <span>Answers are generated from your parenting knowledge base.</span>
+                        </div>
+                        <span id="latestResult">Ready</span>
+                    </div>
+
+                    <div class="chat-feed" id="chatFeed">
+                        <article class="chat-card assistant">
+                            <div class="chat-role">Assistant</div>
+                            <p>Hi, ask me any parenting question. I will keep the answer practical and show the source topics used.</p>
+                        </article>
+                    </div>
+
+                    <form id="askForm" class="ask-form">
+                        <textarea id="queryInput" rows="3" placeholder="Ask your question here..."></textarea>
+                        <button type="submit" class="send-btn">Ask</button>
+                    </form>
+                </section>
+
+                <aside class="auth-panel" aria-label="Account and document tools">
+                    <div class="auth-head">
+                        <strong>Account</strong>
+                        <span>Required for chat</span>
+                    </div>
+                    <div class="auth-tabs">
+                        <button class="auth-tab active" data-auth-tab="signup" type="button">Sign Up</button>
+                        <button class="auth-tab" data-auth-tab="login" type="button">Log In</button>
+                    </div>
+                    <form id="signupForm" class="auth-form active">
+                        <label>
+                            <span>Name</span>
+                            <input id="signupName" type="text" placeholder="Your name" autocomplete="name">
+                        </label>
+                        <label>
+                            <span>Email</span>
+                            <input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email">
+                        </label>
+                        <label>
+                            <span>Password</span>
+                            <input id="signupPassword" type="password" placeholder="Create password" autocomplete="new-password">
+                        </label>
+                        <button type="submit" class="primary-btn">Create account</button>
+                    </form>
+                    <form id="loginForm" class="auth-form">
+                        <label>
+                            <span>Email</span>
+                            <input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email">
+                        </label>
+                        <label>
+                            <span>Password</span>
+                            <input id="loginPassword" type="password" placeholder="Your password" autocomplete="current-password">
+                        </label>
+                        <button type="submit" class="primary-btn">Log in</button>
+                    </form>
+                    <p id="authMessage" class="status-text"></p>
+
+                    <section class="upload-panel" aria-label="Document upload">
+                        <div class="upload-head">
+                            <strong>Add documents</strong>
+                            <span>PDF, DOCX, TXT, CSV</span>
+                        </div>
+                        <form id="uploadForm" class="upload-form">
+                            <input id="documentInput" type="file" accept=".pdf,.docx,.txt,.csv">
+                            <button type="submit" class="secondary-btn">Upload document</button>
+                        </form>
+                        <p id="uploadMessage" class="status-text"></p>
+                    </section>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

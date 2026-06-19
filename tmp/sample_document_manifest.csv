@@ -1,0 +1,4 @@
+chunk_id,source,document_type,chunk_index,source_chunk_index,title,age_group,risk_level,tags
+6a616ad29aad,sample_doc.docx,docx,1,1,Tummy Time Basics,0-3 months,low,"newborn,tummy time"
+58e2d18cc084,sample_guidance.csv,csv,2,1,Starting Solid Foods,6-12 months,low,"feeding,tantrum,solid"
+86e5580ef81b,sample_sleep.txt,txt,3,1,Newborn Sleep Patterns,0-3 months,low,"sleep,feeding,newborn"

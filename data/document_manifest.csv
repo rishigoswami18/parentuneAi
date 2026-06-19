@@ -1,0 +1,21 @@
+chunk_id,source,document_type,chunk_index,source_chunk_index,title,age_group,risk_level,tags
+a1278541373a,parenting_docs.txt,txt,1,1,Newborn Sleep Patterns,0-3 months,low,"sleep,feeding,newborn"
+03e47eb87fea,parenting_docs.txt,txt,2,2,Three Month Sleep Routine,3-6 months,low,"sleep,feeding"
+d1d95d5d9075,parenting_docs.txt,txt,3,3,Frequent Night Waking,general,low,teething
+c1c952ce3b2d,parenting_docs.txt,txt,4,4,Tummy Time Basics,0-3 months,low,"newborn,tummy time"
+8ec06079a639,parenting_docs.txt,txt,5,5,Responsive Breastfeeding,6-12 months,low,feeding
+2909e2259ad8,parenting_docs.txt,txt,6,6,Paced Bottle Feeding,caregiver,low,"sleep,feeding"
+f755eaa394fe,parenting_docs.txt,txt,7,7,Starting Solid Foods,6-12 months,low,solid
+1e626ae1fa88,parenting_docs.txt,txt,8,8,Introducing New Foods,caregiver,low,solid
+f46c43dcdfef,parenting_docs.txt,txt,9,9,Teething Signs,general,medical_review,"sleep,teething,fever"
+1a0153baa4be,parenting_docs.txt,txt,10,10,Understanding Baby Crying,general,low,
+95da065af66d,parenting_docs.txt,txt,11,11,Toddler Tantrum Support,1-3 years,low,tantrum
+b7db8deacb2d,parenting_docs.txt,txt,12,12,Calm Tantrum Script,caregiver,low,tantrum
+82b3e5d07297,parenting_docs.txt,txt,13,13,Toddler Appetite Changes,1-3 years,low,
+c2d3660a3ead,parenting_docs.txt,txt,14,14,Balanced Toddler Meals,1-3 years,low,
+4525abac6bf7,parenting_docs.txt,txt,15,15,Screen Time Boundaries,general,low,screen
+df4f41be35b7,parenting_docs.txt,txt,16,16,Fever Safety Guidance,general,medical_review,"sleep,fever"
+9df733ae658c,parenting_docs.txt,txt,17,17,Pediatric Visit Preparation,caregiver,low,"sleep,feeding,milestone,vaccin"
+107ab23aebd9,parenting_docs.txt,txt,18,18,Developmental Milestone Ranges,1-3 years,low,milestone
+6d1e78f4ee8c,parenting_docs.txt,txt,19,19,Parent Wellbeing Support,caregiver,low,stress
+aad75dfe565d,parenting_docs.txt,txt,20,20,Quality Parenting Guidance,caregiver,low,
